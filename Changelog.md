@@ -1,5 +1,23 @@
 # Change log for Docker-cheatset
 
+## 0.26.0 2026-12-09 maintenance release
+
+- Bumped Docker base image from `ruby:4.0.9-slim-trixie` to `ruby:4.0.10-slim-trixie`, via PR [#248](https://github.com/jonasbn/docker-cheatset/pull/248) from @dependabot
+
+- Bumped `sqlite3` from `2.9.6` to `2.10.2`, via PR [#246](https://github.com/jonasbn/docker-cheatset/pull/246) from @dependabot
+
+- Bumped `nokogiri` from `1.19.4` to `1.19.5`, via PR [#243](https://github.com/jonasbn/docker-cheatset/pull/243) from @dependabot
+
+- Bumped `zizmorcore/zizmor-action` from `0.8.0` to `0.9.2`, via PR [#241](https://github.com/jonasbn/docker-cheatset/pull/241), [#250](https://github.com/jonasbn/docker-cheatset/pull/250) from @dependabot
+
+- Bumped `rojopolis/spellcheck-github-actions` from `0.68.0` to `1.0.0`, via PR [#242](https://github.com/jonasbn/docker-cheatset/pull/242), [#249](https://github.com/jonasbn/docker-cheatset/pull/249) from @dependabot
+
+- Bumped `docker/login-action` from `4.7.0` to `4.8.0`, via PR [#240](https://github.com/jonasbn/docker-cheatset/pull/240) from @dependabot
+
+- Standardized the `zizmor` GitHub Actions workflow to match the setup used across other repositories, via PR [#245](https://github.com/jonasbn/docker-cheatset/pull/245)
+
+- Updated `docs/TODO.md` with verified findings on the haml 6+ `escape_html` issue and next steps for lifting the haml pin, via PR [#244](https://github.com/jonasbn/docker-cheatset/pull/244)
+
 ## 0.25.0 2026-11-02 maintenance release
 
 - Bumped Docker base image from `ruby:4.0.8-slim-trixie` to `ruby:4.0.9-slim-trixie`, via PR [#236](https://github.com/jonasbn/docker-cheatset/pull/236) from @dependabot
